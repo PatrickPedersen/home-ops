@@ -38,25 +38,21 @@ specifiers = ["2026.12.1"]
 
 [tools.cloudflared."platforms.linux-arm64"]
 checksum = "sha256:b577984c074b37547753266775915340caf31b43893d26f62093bec172b89ae9"
-checksum_source = "mise-versions"
 url = "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-linux-arm64"
 url_api = "https://api.github.com/repos/cloudflare/cloudflared/releases/assets/892153385"
 
 [tools.cloudflared."platforms.linux-x64"]
 checksum = "sha256:0b11d07d65a43a66da5f9a883a8defe8aa5da0d69b4cfcf461601cd32cbf7657"
-checksum_source = "mise-versions"
 url = "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-linux-amd64"
 url_api = "https://api.github.com/repos/cloudflare/cloudflared/releases/assets/892152698"
 
 [tools.cloudflared."platforms.macos-arm64"]
 checksum = "sha256:9d632cca1a44988dc173a7de348589e5b0bdb67d37903f0474dfb0d62215aebb"
-checksum_source = "mise-versions"
 url = "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-darwin-arm64.tgz"
 url_api = "https://api.github.com/repos/cloudflare/cloudflared/releases/assets/892149841"
 
 [tools.cloudflared."platforms.macos-x64"]
 checksum = "sha256:647e4c9fdad530636928e855c40a8d612c54d3901e3082382589a459204d30b4"
-checksum_source = "mise-versions"
 url = "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-darwin-amd64.tgz"
 url_api = "https://api.github.com/repos/cloudflare/cloudflared/releases/assets/892150222"
 
@@ -67,25 +63,21 @@ specifiers = ["2.10.2"]
 
 [tools.flux2."platforms.linux-arm64"]
 checksum = "sha256:08465ab8689552fa14cf595e83ce643f2a8576eb8b01251d7d7e5604302a82c6"
-checksum_source = "mise-versions"
 url = "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/fluxcd/flux2/releases/assets/860545803"
 
 [tools.flux2."platforms.linux-x64"]
 checksum = "sha256:bb8d4e122bbd22224ecbbd519e0ef65d74e2468410f4293ad56926d1db769544"
-checksum_source = "mise-versions"
 url = "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/fluxcd/flux2/releases/assets/860545804"
 
 [tools.flux2."platforms.macos-arm64"]
 checksum = "sha256:2528aa7412f54b4db95526ced887439d4900487b65ffecd772d08d6cf9016ca1"
-checksum_source = "mise-versions"
 url = "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/fluxcd/flux2/releases/assets/860545793"
 
 [tools.flux2."platforms.macos-x64"]
 checksum = "sha256:f3b20a5e38f493e392ecf470614ec14a5b75612e00eaafe5cadf6fe8310e8926"
-checksum_source = "mise-versions"
 url = "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_darwin_amd64.tar.gz"
 url_api = "https://api.github.com/repos/fluxcd/flux2/releases/assets/860545789"
 
@@ -125,25 +117,21 @@ specifiers = ["v0.6.2"]
 
 [tools."github:postfinance/topf"."platforms.linux-arm64"]
 checksum = "sha256:8f528bd90fc3d173a0a10609dbc1a5001ae002f44fd75c214b5e760aff3f0514"
-checksum_source = "mise-versions"
 url = "https://github.com/postfinance/topf/releases/download/v0.6.2/topf_linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/postfinance/topf/releases/assets/668624296"
 
 [tools."github:postfinance/topf"."platforms.linux-x64"]
 checksum = "sha256:793dc87c97a6545fd73db82c3558306644d9e6914010f2636d1470cf55272405"
-checksum_source = "mise-versions"
 url = "https://github.com/postfinance/topf/releases/download/v0.6.2/topf_linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/postfinance/topf/releases/assets/668624308"
 
 [tools."github:postfinance/topf"."platforms.macos-arm64"]
 checksum = "sha256:c263c13976eb88b37a2ae3a95b7b76493abf1630b819509b20d6b481acd9f8b7"
-checksum_source = "mise-versions"
 url = "https://github.com/postfinance/topf/releases/download/v0.6.2/topf_darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/postfinance/topf/releases/assets/668624305"
 
 [tools."github:postfinance/topf"."platforms.macos-x64"]
 checksum = "sha256:19370b0e94518d54d42d988be7831fd6f5d10067e3484042a742abe4402a88a9"
-checksum_source = "mise-versions"
 url = "https://github.com/postfinance/topf/releases/download/v0.6.2/topf_darwin_amd64.tar.gz"
 url_api = "https://api.github.com/repos/postfinance/topf/releases/assets/668624311"
 
