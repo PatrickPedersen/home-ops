@@ -17,7 +17,7 @@ spec:
             # LinuxServer-style image: s6 starts as root, then drops to PUID/PGID.
             image:
               repository: ghcr.io/rogerfar/rdtclient
-              tag: 2.0.147@sha256:c5555733c9096b771be1c4c0d350c4b80e1862373f074dd2bdba062ac8f08d79
+              tag: 2.0.150@sha256:a0414b95f95d23b10adb0db5898f80e2b4c7680ea08aa59978bacaf2b57f44c4
             env:
               TZ: Europe/Copenhagen
               PUID: "100000"
